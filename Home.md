@@ -16,4 +16,4 @@ Welcome to the tronics1 wiki!
 [download](https://puredata.info/downloads/pure-data)
 * 波形編集 (例えば
 [audacity](http://www.audacityteam.org/download/)
-など)
+)
