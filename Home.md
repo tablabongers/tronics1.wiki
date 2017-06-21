@@ -14,3 +14,6 @@ Welcome to the tronics1 wiki!
 ## ソフトウェア
 * puredata(vanilla) 
 [download](https://puredata.info/downloads/pure-data)
+* 波形編集 (例えば
+[audacity](http://www.audacityteam.org/download/)
+など)
