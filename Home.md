@@ -3,6 +3,8 @@ Welcome to the tronics1 wiki!
 タブラボンゴトロニクス1
 # 必要なもの
 ## ハードウェア
+* タブラボンゴ
+* タブラボンゴ用マイクセット（マイク，クランプ，ケーブル，...）
 * PC/Mac
 * オーディオインタフェース (
  例えば[zoom](https://www.zoom.co.jp/ja/products/production-recording/audio-interfaces/u-44-handy-audio-interface)
