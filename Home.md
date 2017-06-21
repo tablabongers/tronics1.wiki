@@ -5,7 +5,7 @@ Welcome to the tronics1 wiki!
 ## ハードウェア
 * PC/Mac
 * オーディオインタフェース
- ex. [zoom](https://www.zoom.co.jp/ja/products/production-recording/audio-interfaces/u-44-handy-audio-interface)
+ 例えば[zoom](https://www.zoom.co.jp/ja/products/production-recording/audio-interfaces/)
 ## ソフトウェア
 * puredata > vanilla 
 https://puredata.info/downloads/pure-data
