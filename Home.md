@@ -4,8 +4,9 @@ Welcome to the tronics1 wiki!
 # 必要なもの
 ## ハードウェア
 * PC/Mac
-* オーディオインタフェース
- 例えば[zoom](https://www.zoom.co.jp/ja/products/production-recording/audio-interfaces/)
+* オーディオインタフェース (
+ 例えば[zoom](https://www.zoom.co.jp/ja/products/production-recording/audio-interfaces/u-44-handy-audio-interface)
+)
 ## ソフトウェア
 * puredata > vanilla 
 https://puredata.info/downloads/pure-data
