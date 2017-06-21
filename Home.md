@@ -5,9 +5,11 @@ Welcome to the tronics1 wiki!
 ## ハードウェア
 * タブラボンゴ
 * タブラボンゴ用マイクセット（マイク，クランプ，ケーブル，...）
-* PC/Mac
+* WindowsPCまたはMac
 * オーディオインタフェース (
- 例えば[zoom](https://www.zoom.co.jp/ja/products/production-recording/audio-interfaces/u-44-handy-audio-interface)
+ 例えば
+[zoom](https://www.zoom.co.jp/ja/products/production-recording/audio-interfaces/u-44-handy-audio-interface)
 )
 ## ソフトウェア
-* puredata(vanilla) [download](https://puredata.info/downloads/pure-data)
+* puredata(vanilla) 
+[download](https://puredata.info/downloads/pure-data)
